@@ -11,6 +11,10 @@ type Dados struct {
 	Senha string `json:"senha"`
 }
 
+// MenuInicial TODO
+func MenuInicial() {
+}
+
 func WriteToFile(usuario []Dados, filleName string) error {
 	b, err := json.MarshalIndent(usuario, "", " ")
 	if err != nil {
